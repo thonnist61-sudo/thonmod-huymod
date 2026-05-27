@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THÒN MOD - HUY MOD</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>Trần Việt Anh</h1>
+
+      <div class="intro">
+        THÒN NIST ĐẸP TRAI <br />
+        HUY ĐẸP TRAI<br />
+        HACK FREE FIRE THÌ IB
+      </div>
+
+      <div class="btn-container">
+        <button
+          class="contact-btn facebook"
+          onclick="openLink('https://www.facebook.com/share/192rkFxDVK/')"
+        >
+          <i class="fab fa-facebook"></i> Facebook
+        </button>
+
+        <button
+          class="contact-btn tiktok"
+          onclick="openLink('https://www.tiktok.com/@thonnist?_r=1&_t=ZS-96hJrRcijX2')"
+        >
+          <i class="fab fa-tiktok"></i> TikTok
+        </button>
+
+        <button
+          class="contact-btn zalo"
+          onclick="openLink('https://zalo.me/thonnist')"
+        >
+          <i class="fab fa-zalo"></i> Zalo
+        </button>
+
+        <button
+          class="contact-btn telegram"
+          onclick="openLink('https://t.me/thonnist')"
+        >
+          <i class="fab fa-telegram"></i> Telegram
+        </button>
+
+        <button
+          class="contact-btn github"
+          onclick="openLink('https://github.com/thonfree123-sudo/')"
+        >
+          <i class="fab fa-github"></i> GitHub
+        </button>
+
+        <button
+          class="contact-btn website"
+          onclick="openLink('https://github.com/thonfree123-sudo/')"
+        >
+          <i class="fa-solid fa-globe"></i> Web Share Code
+        </button>
+      </div>
+    </div>
+
+    <button id="musicBtn" title="Play/Pause">
+      <i class="fa-solid fa-play"></i>
+    </button>
+
+    <audio id="bgMusic" loop>
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script>
+      function openLink(url) {
+        window.open(url, "_blank");
+      }
+
+      const musicBtn = document.getElementById("musicBtn");
+      const bgMusic = document.getElementById("bgMusic");
+      let playing = false;
+
+      musicBtn.addEventListener("click", () => {
+        if (!playing) {
+          bgMusic.play();
+          musicBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+          playing = true;
+        } else {
+          bgMusic.pause();
+          musicBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+          playing = false;
+        }
+      });
+    </script>
+  </body>
+</html>
